@@ -6,7 +6,7 @@ Word policies, spreadsheets with merged headings and subtotal rows, CSV exports,
 and scans. It answers from text by searching it, and from tables by querying them, so a total over thousands
 of rows is exact.
 
-Open source (MIT) from OpenJetty. Version 0.15.0. Private repository until the owner says publish.
+Open source (MIT) from OpenJetty. Version 0.15.0.
 
 ## Results, failures first
 
